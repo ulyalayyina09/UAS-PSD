@@ -1,0 +1,6 @@
+{
+  "name": "Figure Kita",
+  "description": "Toko cetak figure 3D custom. Pilih produk, opsi finishing polos/full-color, atau unggah file custom 3D Anda sendiri. Lengkap dengan pembayaran terintegrasi dan pelacak status produksi pesanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
